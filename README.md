@@ -1,299 +1,264 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f0c29,302b63,24243e&height=220&section=header&text=Nandhana%20K%20S&fontSize=42&fontColor=E0D9FF&animation=fadeIn" />
-</p>
 
-<h3 align="center">Cybersecurity Researcher • Offensive Security • Lab Developer</h3>
+<!-- ================================================= -->
+<!--                 PROFILE HEADER                    -->
+<!-- ================================================= -->
 
-<p align="center">
-Focused on real-world attack simulation & interactive security labs
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=A970FF&center=true&vCenter=true&width=650&lines=Offensive+Security+Researcher;Web+Exploitation+%7C+Network+Security;Building+Interactive+Cyber+Labs;OWASP+Top+10+Focused+Learning" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=180&section=header&text=NANDHANA%20K%20S&fontSize=48&fontColor=E6DEFF&fontAlignY=42&desc=CYBERSECURITY%20%7C%20SECURITY%20ENGINEERING%20%7C%20LAB%20DEVELOPMENT&descSize=13&descAlignY=68&descColor=A99AE9" width="100%"/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nandhanaks2004&show_icons=true&theme=radical&hide_border=true&border_radius=14&title_color=A970FF&icon_color=BB86FC" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nandhanaks2004&theme=radical&hide_border=true&border_radius=14&ring=A970FF&fire=BB86FC" height="170"/>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandhanaks2004&layout=compact&theme=radical&hide_border=true&border_radius=14&title_color=A970FF"/>
-</p>
+### Cybersecurity Researcher | Offensive Security | Security Engineering
+
+Building security tools, analysing attack surfaces,
+and engineering practical security environments.
+
+<br/>
+
+<a href="https://github.com/Nandhanaks2004">
+<img src="https://img.shields.io/badge/GitHub-Profile-151B2B?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://in.linkedin.com/in/nandhana-k-s-49b79827b">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-151B2B?style=flat-square&logo=linkedin&logoColor=0A66C2"/>
+</a>
+
+</div>
 
 ---
 
-<h2 align="center">Domain Expertise</h2>
+<!-- ================================================= -->
+<!--                 PROFILE OVERVIEW                  -->
+<!-- ================================================= -->
 
-<table align="center">
-<tr>
+## 01 / Professional Overview
 
-<td align="center" width="25%">
-<b>🔐 Web Security</b><br><br>
-SQLi<br>
-XSS<br>
-Auth Flaws<br>
-Logic Bugs
-</td>
+My work focuses on practical cybersecurity, offensive
+security assessment, security tooling, and interactive
+laboratory development.
 
-<td align="center" width="25%">
-<b>🌐 Network</b><br><br>
-Scanning<br>
-Enumeration<br>
-Exploitation<br>
-Firewall Analysis
-</td>
+I explore how vulnerabilities emerge, how attack paths
+can be identified, and how security weaknesses can be
+analysed and addressed.
 
-<td align="center" width="25%">
-<b>🏢 Active Directory</b><br><br>
-Enumeration<br>
-Credentials<br>
-Kerberos
-</td>
+**Primary areas of interest**
 
-<td align="center" width="25%">
-<b>⚙️ API Security</b><br><br>
-Endpoints<br>
-Auth Issues<br>
-Input Validation
-</td>
+- Offensive Security & Vulnerability Assessment
+- Web Application & API Security
+- Network & Infrastructure Security
+- Active Directory Security
+- Android Application Security
+- Security Operations & Threat Detection
+- Security Automation & Tool Development
 
-</tr>
-
-<tr>
-
-<td align="center">
-<b>📱 Android</b><br><br>
-Static Analysis<br>
-Dynamic Analysis<br>
-Reverse Engg
-</td>
-
-<td align="center">
-<b>💻 System Exploitation</b><br><br>
-Priv Esc<br>
-Misconfig<br>
-Enumeration
-</td>
-
-<td align="center">
-<b>🛡️ SOC</b><br><br>
-Logs<br>
-Detection<br>
-Response
-</td>
-
-<td align="center">
-<b>⚡ Focus</b><br><br>
-Attack Simulation<br>
-Lab Development<br>
-</td>
-
-</tr>
-</table>
 ---
 
-<h2 align="center">🟣 Technical Skills</h2>
+<!-- ================================================= -->
+<!--                SECURITY CAPABILITIES              -->
+<!-- ================================================= -->
 
-<p align="center">
+## 02 / Security Capabilities
 
-<!-- Operating Systems -->
-<img src="https://img.shields.io/badge/Kali_Linux-1a1a2e?style=for-the-badge&logo=linux&logoColor=A970FF"/>
-<img src="https://img.shields.io/badge/Ubuntu-1a1a2e?style=for-the-badge&logo=ubuntu&logoColor=BB86FC"/>
+| Domain | Technical Areas |
+|---|---|
+| Web Application Security | SQL Injection, XSS, CSRF, SSRF, Access Control, Authentication |
+| API Security | BOLA, Broken Authentication, JWT, Authorization Testing |
+| Network Security | Reconnaissance, Port Scanning, Enumeration, Service Analysis |
+| Active Directory | Kerberos, Domain Enumeration, Privilege Escalation |
+| Android Security | APK Analysis, Static Analysis, Dynamic Analysis, Frida |
+| Security Operations | SIEM, Log Analysis, Detection, Alert Triage |
+| LLM Security | Prompt Injection, Jailbreaking, Information Disclosure |
+| Security Engineering | Python Automation, Lab Development, Security Tooling |
 
-<br><br>
+---
 
-<!-- Web & Pentesting Tools -->
-<img src="https://img.shields.io/badge/Burp_Suite-1a1a2e?style=for-the-badge&logo=burpsuite&logoColor=A970FF"/>
-<img src="https://img.shields.io/badge/Nmap-1a1a2e?style=for-the-badge&logo=gnometerminal&logoColor=BB86FC"/>
-<img src="https://img.shields.io/badge/Metasploit-1a1a2e?style=for-the-badge&logo=metasploit&logoColor=A970FF"/>
-<img src="https://img.shields.io/badge/Wireshark-1a1a2e?style=for-the-badge&logo=wireshark&logoColor=BB86FC"/>
+<!-- ================================================= -->
+<!--                 TECHNICAL STACK                   -->
+<!-- ================================================= -->
 
-<br><br>
+## 03 / Technical Stack
 
-<!-- Advanced / Offensive Tools -->
-<img src="https://img.shields.io/badge/Mimikatz-1a1a2e?style=for-the-badge&logo=windows&logoColor=A970FF"/>
-<img src="https://img.shields.io/badge/John_the_Ripper-1a1a2e?style=for-the-badge&logo=hackthebox&logoColor=BB86FC"/>
-<img src="https://img.shields.io/badge/Hydra-1a1a2e?style=for-the-badge&logo=gnu&logoColor=A970FF"/>
+### Security & Assessment
 
-<br><br>
-
-<!-- Android Pentesting -->
-<img src="https://img.shields.io/badge/MobSF-1a1a2e?style=for-the-badge&logo=android&logoColor=BB86FC"/>
-<img src="https://img.shields.io/badge/Frida-1a1a2e?style=for-the-badge&logo=android&logoColor=A970FF"/>
-<img src="https://img.shields.io/badge/ADB-1a1a2e?style=for-the-badge&logo=android&logoColor=BB86FC"/>
-
-<br><br>
-
-<!-- Programming -->
-<img src="https://img.shields.io/badge/Python-1a1a2e?style=for-the-badge&logo=python&logoColor=A970FF"/>
-<img src="https://img.shields.io/badge/Bash-1a1a2e?style=for-the-badge&logo=gnubash&logoColor=BB86FC"/>
-
+<p>
+<img src="https://img.shields.io/badge/Burp_Suite-111827?style=flat-square&logo=burpsuite&logoColor=FF6633"/>
+<img src="https://img.shields.io/badge/Nmap-111827?style=flat-square&logo=gnometerminal&logoColor=7AA2F7"/>
+<img src="https://img.shields.io/badge/Metasploit-111827?style=flat-square&logo=metasploit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=1679A7"/>
+<img src="https://img.shields.io/badge/Nessus-111827?style=flat-square&logo=tenable&logoColor=white"/>
+<img src="https://img.shields.io/badge/OWASP_ZAP-111827?style=flat-square&logo=owasp&logoColor=white"/>
 </p>
----
 
-<h2 align="center">🟣 Practical Work</h2>
+### Android Security
 
-<table align="center">
-<tr>
+<p>
+<img src="https://img.shields.io/badge/JADX-111827?style=flat-square&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/MobSF-111827?style=flat-square&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/Frida-111827?style=flat-square&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/ADB-111827?style=flat-square&logo=android&logoColor=3DDC84"/>
+</p>
 
-<td align="center" width="33%">
-<b>🧪 Lab Development</b><br><br>
-Vulnerable Environments<br>
-SQLi • XSS • Auth Flaws<br>
-Attack Simulation
-</td>
+### Defensive Security
 
-<td align="center" width="33%">
-<b>🔍 Security Testing</b><br><br>
-Vulnerability Assessment<br>
-Weakness Analysis<br>
-Exploitation Paths
-</td>
+<p>
+<img src="https://img.shields.io/badge/Splunk-111827?style=flat-square&logo=splunk&logoColor=65A637"/>
+<img src="https://img.shields.io/badge/Wazuh-111827?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-111827?style=flat-square&logoColor=white"/>
+</p>
 
-<td align="center" width="33%">
-<b>⚙️ Automation</b><br><br>
-Recon Scripts<br>
-Scanning Automation<br>
-Workflow Optimization
-</td>
+### Development & Infrastructure
 
-</tr>
-</table>
----
-
-<h2 align="center">🟣 Key Projects</h2>
-
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-<b>⚡ VulnAI</b><br><br>
-Automated Vulnerability<br>
-Detection & Remediation
-</td>
-
-<td align="center" width="50%">
-<b>🧠 Threat Intelligence</b><br><br>
-Attacker Behavior<br>
-Threat Pattern Analysis
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-<b>🔐 JWT Learning App</b><br><br>
-Token-Based Auth<br>
-Security Analysis
-</td>
-
-<td align="center">
-<b>🧪 Cyber Lab Suite</b><br><br>
-SQLi • XSS • Auth Labs<br>
-Hands-on Simulation
-</td>
-
-</tr>
-</table>
----
-
-<h2 align="center">🟣 Research Approach</h2>
-
-<p align="center">
-🔍 Recon → 📡 Enumeration → 🧠 Analysis → 💥 Exploitation → 📊 Impact → 🛠 Fix
+<p>
+<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624"/>
+<img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=009688"/>
 </p>
 
 ---
 
-<h2 align="center">🟣 Learning Methodology</h2>
+<!-- ================================================= -->
+<!--                  FEATURED WORK                    -->
+<!-- ================================================= -->
 
-<p align="center">
-📘 Concept → 🧪 Simulation → 💥 Exploit → 🔍 Root Cause → 🛠 Secure
-</p>
+## 04 / Selected Engineering Work
 
----
+### 01. HackSafe-Lab
+**Interactive Cybersecurity Learning Environment**
 
-<h2 align="center">🟣 Current Focus</h2>
+An interactive web-based environment featuring cybersecurity
+concepts, practical simulations, and security challenges.
 
-<p align="center">
-🔥 Advanced Web Exploitation &nbsp;|&nbsp;
-🏢 Active Directory Attacks &nbsp;|&nbsp;
-⚙️ Security Automation &nbsp;|&nbsp;
-🧪 Cyber Lab Development
-  cloud security 
-</p>
+[View Repository](https://github.com/Nandhanaks2004/HackSafe-Lab)
 
----
-<h2 align="center">🟣 Web Security Labs</h2>
+### 02. Threat Intelligence Aggregator
+**Threat Intelligence & Indicator Analysis**
 
-<table align="center">
-<tr>
+A Python-based platform integrating threat intelligence
+sources to support malicious IP and domain investigation.
 
-<td align="center" width="33%">
-<b>🧪 SQL Injection Lab</b><br><br>
-Query Manipulation<br>
-Auth Bypass<br>
-Data Extraction
-</td>
+[View Repository](https://github.com/Nandhanaks2004/threat-intel-aggregator)
 
-<td align="center" width="33%">
-<b>🧪 XSS Lab</b><br><br>
-Script Injection<br>
-Browser Execution<br>
-Payload Behavior
-</td>
+### 03. JWT Learning App
+**Authentication & Token Security**
 
-<td align="center" width="33%">
-<b>🧪 CSRF Lab</b><br><br>
-Request Forgery<br>
-Session Abuse<br>
-User Impersonation
-</td>
+An application focused on understanding token-based
+authentication and JWT security concepts.
 
-</tr>
+[View Repository](https://github.com/Nandhanaks2004/JWT-Learning-App)
 
-<tr>
+### 04. NetLab
+**Interactive Networking Simulator**
 
-<td align="center">
-<b>🧪 SSRF Lab</b><br><br>
-Server Requests<br>
-Internal Network Access<br>
-Metadata Exploitation
-</td>
+A visual environment for exploring networking concepts,
+protocol flows, and subnetting exercises.
 
-<td align="center">
-<b>🧪 Auth & Access Lab</b><br><br>
-Login Flaws<br>
-IDOR<br>
-Privilege Escalation
-</td>
+[View Repository](https://github.com/Nandhanaks2004/NetLab-Interactive-Networking-Learning-Simulator)
 
-<td align="center">
-<b>🧪 JWT Lab</b><br><br>
-Token Structure<br>
-Auth Flow<br>
-Security Weaknesses
-</td>
+### 05. WebFlow-Lab
+**Web Architecture & Request Lifecycle Simulator**
 
-</tr>
+An interactive environment demonstrating DNS resolution,
+HTTP communication, server processing, and browser rendering.
 
-<tr>
-
-<td colspan="3" align="center">
-<b>🧪 OWASP Top 10 Lab</b><br><br>
-Complete Vulnerability Suite<br>
-Simulation-Based Learning
-</td>
-
-</tr>
-</table>
+[View Repository](https://github.com/Nandhanaks2004/WebFlow-Lab)
 
 ---
 
-## Contact
+<!-- ================================================= -->
+<!--                PRACTICAL ENGINEERING              -->
+<!-- ================================================= -->
 
-LinkedIn
-https://in.linkedin.com/in/nandhana-k-s-49b79827b
+## 05 / Practical Security Engineering
 
+**Vulnerability Assessment**
+
+- Attack surface identification
+- Service and endpoint enumeration
+- Vulnerability validation
+- Impact analysis and remediation
+
+**Security Lab Development**
+
+- Vulnerable application environments
+- Attack simulation workflows
+- Web and API security scenarios
+- Practical security demonstrations
+
+**Automation & Tool Development**
+
+- Python-based security utilities
+- Reconnaissance automation
+- Security workflow development
+- Data processing and analysis
+
+---
+
+<!-- ================================================= -->
+<!--                 TECHNICAL APPROACH                -->
+<!-- ================================================= -->
+
+## 06 / Security Assessment Workflow
+
+<div align="center">
+
+`RECONNAISSANCE` → `ENUMERATION` → `ANALYSIS`
+→ `VALIDATION` → `IMPACT` → `REMEDIATION`
+
+<br/>
+
+**Understand the system. Identify the weakness.
+Validate the impact. Improve the security.**
+
+</div>
+
+---
+
+<!-- ================================================= -->
+<!--                   CONTRIBUTIONS                   -->
+<!-- ================================================= -->
+
+## 07 / Development Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Nandhanaks2004&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A99AE9&text_color=C9D1E0&icon_color=8B7CF6" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandhanaks2004&layout=compact&hide_border=true&bg_color=0B1020&title_color=A99AE9&text_color=C9D1E0" height="165"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Nandhanaks2004&theme=transparent&hide_border=true&ring=A99AE9&fire=8B7CF6&currStreakLabel=A99AE9" width="70%"/>
+
+</div>
+
+---
+
+<!-- ================================================= -->
+<!--                    CONTACT                        -->
+<!-- ================================================= -->
+
+## 08 / Connect
+
+<div align="center">
+
+<a href="https://github.com/Nandhanaks2004">
+<img src="https://img.shields.io/badge/GitHub-Nandhanaks2004-151B2B?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://in.linkedin.com/in/nandhana-k-s-49b79827b">
+<img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-151B2B?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+**ENGINEERED TO EXPLORE. BUILT TO SECURE.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=100&section=footer" width="100%"/>
+
+</div>
